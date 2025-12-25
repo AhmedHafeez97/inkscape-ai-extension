@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Inkscape AI</name>
+  <id>com.local.svg_ai_generate</id>
+
+  <param name="engine_dir" type="path" mode="folder"
+       gui-text="Engine folder (contains .venv, generate_svg.py, config.json)"></param>
+
+  <param name="prompt" type="string" gui-text="Prompt (describe SVG)"></param>
+
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="AI"/>
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">inkscape_ai.py</command>
+  </script>
+</inkscape-extension>

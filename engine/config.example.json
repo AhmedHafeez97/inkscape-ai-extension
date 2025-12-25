@@ -1,0 +1,4 @@
+{
+    "openai_api_key": "YOUR_API_KEY_HERE",
+    "model": "gpt-5.1"
+}
